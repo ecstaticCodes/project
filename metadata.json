@@ -1,0 +1,5 @@
+{
+  "name": "Movie Explorer",
+  "description": "A simple and clean movie and TV show browser using TMDB API.",
+  "requestFramePermissions": []
+}
